@@ -1,3 +1,5 @@
+# Complaint Management System
+
 <p align="center">
   <img src="docs/banner.png" alt="Complaint Management System — user, staff and admin portals" width="100%">
 </p>
